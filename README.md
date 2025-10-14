@@ -12,7 +12,7 @@ This project was developed as part of my initial studies in back-end development
 
 -[About the Project](#-about-the-project)
 -[Technologies Used](#-technologies-used)
--[How to Run the Project](#-how-to-run-project)
+-[How to Run the Project](#-How-to-run-the-project)
 -[API Routes](#-api-routes)
 -[Author](#-author)
 
