@@ -12,7 +12,7 @@ This project was developed as part of my initial studies in back-end development
 
 -[About the Project](#-about-the-project)
 -[Technologies Used](#-technologies-used)
--[How to Run the Project](#-How-to-run-the-project)
+-[How to Run the Project](#-how-to-run-the-project)
 -[API Routes](#-api-routes)
 -[Author](#-author)
 
@@ -40,6 +40,7 @@ Before starting, make sure you have the following tools installed:
 
 ### Running the Application
 
+bash
 # 1. Clone this repository
 $ git clone https://github.com/Kaua-lop/minha-primeira-api.git
 
