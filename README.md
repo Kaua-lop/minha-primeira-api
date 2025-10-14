@@ -86,9 +86,8 @@ json
   "concluida": true
 }
 
-
-Example response (status 201 Created):
-
+**Example response (status 201 Created):**
+json
 {
   "id": 3,
   "titulo": "Write the project README",
