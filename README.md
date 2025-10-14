@@ -40,7 +40,7 @@ Before starting, make sure you have the following tools installed:
 
 ### Running the Application
 
-bash
+```bash
 # 1. Clone this repository
 $ git clone https://github.com/Kaua-lop/minha-primeira-api.git
 
@@ -54,6 +54,9 @@ $ npm install
 $ node index.js
 
 # The server will start on port:3000 - access http://localhost:3000
+```
+
+---
 
 ### 🗺️ API Routes
 
@@ -62,7 +65,7 @@ The API provides the following routes:
 #### GET /tarefas
 Returns a list of all registered tasks.
 **Example response:**
-json
+```json
 [
   {
     "id": 1,
@@ -75,25 +78,28 @@ json
     "concluida": true
   }
 ]
+```
 
 #### POST /tarefas
 Adds a new task to the list.
 You must send the task data in the request body as JSON.
 
 **Example request body:**
-json
+```json
 {
   "titulo": "Write the project README",
   "concluida": true
 }
-
+```
 **Example response (status 201 Created):**
-json
+```json
 {
   "id": 3,
   "titulo": "Write the project README",
   "concluida": true
 }
+```
+---
 
 ### 👨‍💻 Author
 
