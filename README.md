@@ -42,10 +42,10 @@ Before starting, make sure you have the following tools installed:
 
 ```bash
 # 1. Clone this repository
-$ git clone https://github.com/Kaua-lop/minha-primeira-api.git
+$ git clone https://github.com/Kaua-lop/my-first-api.git
 
 # 2. Navigate to the project folder
-$ cd minha-primeira-api
+$ cd my-first-api
 
 # 3. Install dependencies
 $ npm install
