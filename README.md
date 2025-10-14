@@ -1,118 +1,103 @@
-# Minha Primeira API - Lista de Tarefas
+# My First API – Task List
 
 ![Status](https://img.shields.io/badge/status-em%20desenvolvimento-yellow?style=for-the-badge)
 ![Linguagem](https://img.shields.io/badge/linguagem-JavaScript-blue?style=for-the-badge)
 ![Framework](https://img.shields.io/badge/framework-Node.js%20%7C%20Express-brightgreen?style=for-the-badge)
 
-> API simples para gerenciamento de uma lista de tarefas (To-Do), criada como projeto de aprendizado em Node.js e Express.
+> A simple API for managing a To-Do list, created as a learning project using Node.js and Express.
 
-Este projeto foi desenvolvido como parte dos meus estudos iniciais em desenvolvimento back-end, focando nos conceitos fundamentais de criação de servidores, rotas e manipulação de requisições HTTP.
+This project was developed as part of my initial studies in back-end development, focusing on the fundamental concepts of creating servers, routes, and handling HTTP requests.
 
----
+### 📋 Table of Contents
 
-### 📋 Tabela de Conteúdos
+-[About the Project](#-about-the-project)
+-[Technologies Used](#-technologies-used)
+-[How to Run the Project](#-how-to-run-project)
+-[API Routes](#-api-routes)
+-[Author](#-author)
 
-- [Sobre o Projeto](#-sobre-o-projeto)
-- [Tecnologias Utilizadas](#-tecnologias-utilizadas)
-- [Como Rodar o Projeto](#-como-rodar-o-projeto)
-- [Rotas da API](#-rotas-da-api)
-- [Autor](#-autor)
+### 📖 About the Project
 
----
+The goal was to create a functional RESTful API that allows listing and adding new tasks.
+For simplicity, the project does not use an external database — tasks are stored in an in-memory array on the server, which means they are reset every time the application is stopped and restarted.
 
-### 📖 Sobre o Projeto
+### 🚀 Technologies Used
 
-O objetivo era criar uma API RESTful funcional que permitisse listar e adicionar novas tarefas. Para simplificar, o projeto **não utiliza um banco de dados externo**; as tarefas são armazenadas em um array na memória do servidor, o que significa que serão reiniciadas toda vez que a aplicação for interrompida e iniciada novamente.
+The project was built using the following technologies:
 
----
+-**[Node.js](https://nodejs.org/en/)**: JavaScript runtime environment for the server side.
+-**[Express.js](https://expressjs.com/pt-br/)**: A Node.js framework that simplifies building APIs and web applications.
 
-### 🚀 Tecnologias Utilizadas
+### ⚙️ How to Run the Project
 
-O projeto foi desenvolvido utilizando as seguintes tecnologias:
+Follow the steps below to run the project locally on your machine.
 
-- **[Node.js](https://nodejs.org/en/)**: Ambiente de execução para o JavaScript no lado do servidor.
-- **[Express.js](https://expressjs.com/pt-br/)**: Framework para Node.js que simplifica a criação de APIs e aplicações web.
+### Prerequisites
 
----
+Before starting, make sure you have the following tools installed:
+-[Node.js](https://nodejs.org/en/)
+-[Git](https://git-scm.com)(optional, to clone the repository)
 
-### ⚙️ Como Rodar o Projeto
+### Running the Application
 
-Siga os passos abaixo para executar o projeto em sua máquina local.
+# 1. Clone this repository
+$ git clone https://github.com/Kaua-lop/minha-primeira-api.git
 
-#### Pré-requisitos
-
-Antes de começar, você vai precisar ter as seguintes ferramentas instaladas em sua máquina:
-- [Node.js](https://nodejs.org/en/)
-- [Git](https://git-scm.com) (Opcional, para clonar o repositório)
-
-#### Rodando a Aplicação
-
-```bash
-# 1. Clone este repositório
-$ git clone [https://github.com/Kaua-lop/minha-primeira-api.git](https://github.com/Kaua-lop/minha-primeira-api.git)
-
-# 2. Acesse a pasta do projeto no terminal/cmd
+# 2. Navigate to the project folder
 $ cd minha-primeira-api
 
-# 3. Instale as dependências
+# 3. Install dependencies
 $ npm install
 
-# 4. Execute a aplicação
+# 4. Run the application
 $ node index.js
 
-# O servidor iniciará na porta:3000 - acesse http://localhost:3000
-```
+# The server will start on port:3000 - access http://localhost:3000
 
----
+### 🗺️ API Routes
 
-### 🗺️ Rotas da API
+The API provides the following routes:
 
-A API possui as seguintes rotas:
-
-#### `GET /tarefas`
-Retorna uma lista com todas as tarefas cadastradas.
-
-**Exemplo de resposta:**
-```json
+#### GET /tarefas
+Returns a list of all registered tasks.
+**Example response:**
+json
 [
   {
     "id": 1,
-    "titulo": "Aprender Node.js",
+    "titulo": "Learn Node.js",
     "concluida": false
   },
   {
     "id": 2,
-    "titulo": "Criar minha primeira API",
+    "titulo": "Build my first API",
     "concluida": true
   }
 ]
-```
 
-#### `POST /tarefas`
-Adiciona uma nova tarefa à lista. Você precisa enviar os dados da tarefa no corpo (`body`) da requisição em formato JSON.
+#### POST /tarefas
+Adds a new task to the list.
+You must send the task data in the request body as JSON.
 
-**Exemplo de corpo da requisição (`body`):**
-```json
+**Example request body:**
+json
 {
-  "titulo": "Fazer o README do projeto",
+  "titulo": "Write the project README",
   "concluida": true
 }
-```
 
-**Exemplo de resposta (status `201 Created`):**
-```json
+
+Example response (status 201 Created):
+
 {
   "id": 3,
-  "titulo": "Fazer o README do projeto",
+  "titulo": "Write the project README",
   "concluida": true
 }
-```
 
----
+### 👨‍💻 Author
 
-### 👨‍💻 Autor
-
-Feito por **Kauã Robert Lopes**.
+Developed by Kauã Robert Lopes.
 
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kaualopes/)
 [![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kaua-lop)
